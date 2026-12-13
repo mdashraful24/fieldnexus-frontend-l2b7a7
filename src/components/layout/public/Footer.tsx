@@ -1,7 +1,7 @@
 import { Wrench } from "lucide-react";
 import Link from "next/link";
-import Container from "@/components/layout/public/Container";
 import Logo from "@/assets/svg/Logo";
+import Container from "@/components/layout/public/Container";
 
 const groups = [
   {
@@ -85,7 +85,19 @@ export default function Footer() {
           <p className="text-xs text-muted-foreground">
             &copy; {currentYear} Field Nexus. All rights reserved.
           </p>
-          <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+          <p className="text-xs text-muted-foreground">
+            Developed and maintained by{" "}
+            <a
+              href="https://ashraful-islam-ratul.netlify.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-foreground transition-colors hover:text-blue-500 hover:underline"
+            >
+              Ashraful Islam Ratul
+            </a>
+            .
+          </p>
+          {/* <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             {bottomBarLinks.map((link) => (
               <li key={link.url}>
                 <Link
@@ -96,7 +108,7 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
-          </ul>
+          </ul> */}
         </div>
       </Container>
     </footer>

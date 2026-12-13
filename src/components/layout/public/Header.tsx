@@ -168,7 +168,7 @@ export default function Header() {
                 render={<Link href="/register" />}
                 className="hidden sm:inline-flex"
               >
-                Get started
+                Join for FREE
               </Button>
             </>
           )}
