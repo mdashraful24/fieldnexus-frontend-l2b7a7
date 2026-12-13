@@ -7,7 +7,7 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section aria-label="Stats">
+    <section aria-label="Stats" className="max-w-6xl w-full mx-auto">
       <div className="grid grid-cols-2 gap-px py-28 sm:grid-cols-4">
         {stats.map((stat) => (
           <div

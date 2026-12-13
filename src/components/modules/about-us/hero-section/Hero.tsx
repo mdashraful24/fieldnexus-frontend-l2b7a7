@@ -17,7 +17,7 @@ export default function Hero() {
             <h1 className="max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
               The connected hub for modern field operations.
             </h1>
-            <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
+            <p className="max-w-3xl text-lg leading-relaxed text-muted-foreground">
               FieldNexus brings customers, vendors, and technicians together on
               one platform — replacing paper files and phone calls with a single
               system that plans, dispatches, tracks, and pays for every field
