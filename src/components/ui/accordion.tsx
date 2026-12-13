@@ -40,7 +40,7 @@ function AccordionTrigger({
     <AccordionPrimitive.Trigger
       data-slot="accordion-trigger"
       className={cn(
-        "group flex flex-1 items-center justify-between gap-4 py-4 text-left font-heading text-base font-medium transition-colors outline-none hover:text-primary focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[panel-open]:text-primary",
+        "group flex flex-1 items-center justify-between gap-4 py-4 text-left font-heading text-base font-medium transition-colors outline-none hover:text-primary focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-panel-open:text-primary",
         className,
       )}
       {...props}
@@ -48,7 +48,7 @@ function AccordionTrigger({
       {children}
       <ChevronDownIcon
         data-icon="inline-end"
-        className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-data-[panel-open]:rotate-180"
+        className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-data-panel-open:rotate-180"
       />
     </AccordionPrimitive.Trigger>
   );
@@ -68,7 +68,7 @@ function AccordionContent({
       )}
       {...props}
     >
-      <div className="pb-4 text-muted-foreground transition-[opacity,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-data-[ending-style]/panel:translate-y-1 group-data-[ending-style]/panel:opacity-0 group-data-[starting-style]/panel:translate-y-1 group-data-[starting-style]/panel:opacity-0 motion-reduce:transition-none">
+      <div className="pb-4 text-muted-foreground transition-[opacity,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-data-ending-style/panel:translate-y-1 group-data-ending-style/panel:opacity-0 group-data-starting-style/panel:translate-y-1 group-data-starting-style/panel:opacity-0 motion-reduce:transition-none">
         {children}
       </div>
     </AccordionPrimitive.Panel>
