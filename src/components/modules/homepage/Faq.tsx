@@ -107,7 +107,8 @@ export default function Faq() {
         </div>
 
         <Accordion
-          ref={faqRef} id="faq"
+          ref={faqRef}
+          id="faq"
           className="w-full rounded-2xl border border-border bg-card/50 px-5 shadow-sm sm:px-7"
           value={openItems}
           onValueChange={setOpenItems}
@@ -128,7 +129,7 @@ export default function Faq() {
                   </span>
                 </AccordionTrigger>
               </AccordionHeader>
-              <AccordionContent className="pl-10 transition-[height,opacity] duration-300 ease-in-out data-ending-style:opacity-0 data-starting-style:opacity-0">
+              <AccordionContent className="pl-10">
                 <p className="max-w-4xl leading-7">{faq.answer}</p>
               </AccordionContent>
             </AccordionItem>

@@ -63,12 +63,14 @@ function AccordionContent({
     <AccordionPrimitive.Panel
       data-slot="accordion-content"
       className={cn(
-        "overflow-hidden text-sm transition-[height] duration-200 ease-out data-ending-style:h-0 data-starting-style:h-0 data-[open]:h-(--accordion-panel-height)",
+        "group/panel h-(--accordion-panel-height) overflow-hidden text-sm transition-[height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] data-ending-style:h-0 data-starting-style:h-0 motion-reduce:transition-none",
         className,
       )}
       {...props}
     >
-      <div className="pb-4 text-muted-foreground">{children}</div>
+      <div className="pb-4 text-muted-foreground transition-[opacity,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-data-[ending-style]/panel:translate-y-1 group-data-[ending-style]/panel:opacity-0 group-data-[starting-style]/panel:translate-y-1 group-data-[starting-style]/panel:opacity-0 motion-reduce:transition-none">
+        {children}
+      </div>
     </AccordionPrimitive.Panel>
   );
 }
