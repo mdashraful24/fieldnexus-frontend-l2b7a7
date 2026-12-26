@@ -248,7 +248,7 @@ export default function LoginForm() {
           Don&apos;t have an account?{" "}
           <Link
             href="/register"
-            className="font-medium underline-offset-4 hover:underline text-primary"
+            className="font-medium underline-offset-4 hover:underline text-primary dark:text-blue-400"
           >
             Create one
           </Link>

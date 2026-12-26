@@ -278,7 +278,7 @@ export default function RegisterForm() {
           <Button
             type="submit"
             disabled={registrationPending}
-            className="h-9 w-full text-sm font-semibold md:h-10"
+            className="h-9 md:h-10 w-full text-sm font-semibold mt-3"
           >
             {registrationPending ? (
               <>
@@ -302,7 +302,7 @@ export default function RegisterForm() {
           Already have an account?{" "}
           <Link
             href="/login"
-            className="font-medium underline-offset-4 hover:underline text-primary"
+            className="font-medium underline-offset-4 hover:underline text-primary dark:text-blue-400"
           >
             Login
           </Link>
