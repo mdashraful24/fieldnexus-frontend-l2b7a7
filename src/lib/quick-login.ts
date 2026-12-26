@@ -1,8 +1,8 @@
 export type QuickLoginRole =
-  | "super-admin"
-  | "admin"
+  | "customer"
   | "technician"
-  | "customer";
+  | "admin"
+  | "super-admin";
 
 export type QuickLoginProfile = {
   role: QuickLoginRole;
@@ -18,16 +18,10 @@ const envProfiles: Array<{
   password: string | undefined;
 }> = [
   {
-    role: "super-admin",
-    label: "Super Admin",
-    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_SUPER_ADMIN_EMAIL,
-    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_SUPER_ADMIN_PASSWORD,
-  },
-  {
-    role: "admin",
-    label: "Admin",
-    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_ADMIN_EMAIL,
-    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_ADMIN_PASSWORD,
+    role: "customer",
+    label: "Customer",
+    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_CUSTOMER_EMAIL,
+    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_CUSTOMER_PASSWORD,
   },
   {
     role: "technician",
@@ -36,10 +30,16 @@ const envProfiles: Array<{
     password: process.env.NEXT_PUBLIC_QUICK_LOGIN_TECHNICIAN_PASSWORD,
   },
   {
-    role: "customer",
-    label: "Customer",
-    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_CUSTOMER_EMAIL,
-    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_CUSTOMER_PASSWORD,
+    role: "admin",
+    label: "Admin",
+    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_ADMIN_EMAIL,
+    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_ADMIN_PASSWORD,
+  },
+  {
+    role: "super-admin",
+    label: "Super Admin",
+    email: process.env.NEXT_PUBLIC_QUICK_LOGIN_SUPER_ADMIN_EMAIL,
+    password: process.env.NEXT_PUBLIC_QUICK_LOGIN_SUPER_ADMIN_PASSWORD,
   },
 ];
 

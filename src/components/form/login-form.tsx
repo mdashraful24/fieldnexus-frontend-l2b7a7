@@ -35,10 +35,10 @@ import { Spinner } from "../ui/spinner";
 import { toast } from "../ui/toast";
 
 const quickLoginIcons: Record<QuickLoginRole, typeof Shield> = {
-  "super-admin": ShieldCheck,
-  admin: Shield,
-  technician: Wrench,
   customer: UserRound,
+  technician: Wrench,
+  admin: Shield,
+  "super-admin": ShieldCheck,
 };
 
 export default function LoginForm() {
@@ -248,7 +248,7 @@ export default function LoginForm() {
           Don&apos;t have an account?{" "}
           <Link
             href="/register"
-            className="font-medium text-foreground underline-offset-4 hover:underline hover:text-primary"
+            className="font-medium underline-offset-4 hover:underline text-primary"
           >
             Create one
           </Link>

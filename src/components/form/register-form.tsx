@@ -302,7 +302,7 @@ export default function RegisterForm() {
           Already have an account?{" "}
           <Link
             href="/login"
-            className="font-medium text-foreground underline-offset-4 hover:underline hover:text-primary"
+            className="font-medium underline-offset-4 hover:underline text-primary"
           >
             Login
           </Link>
