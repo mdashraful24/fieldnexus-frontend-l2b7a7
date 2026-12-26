@@ -13,6 +13,14 @@ import { useGoogleOAuth, useRedirectToDashboard } from "@/hooks";
 import { getApiErrorMessage } from "@/lib/apiError";
 
 export default function GoogleLoginComponent() {
+  if (!process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID) {
+    return null;
+  }
+
+  return <GoogleLoginButton />;
+}
+
+function GoogleLoginButton() {
   const [promptRequested, setPromptRequested] = useState(false);
   const { mutate: googleLogin, isPending } = useGoogleOAuth();
   const { redirectToDashboard, isRedirecting } = useRedirectToDashboard();
