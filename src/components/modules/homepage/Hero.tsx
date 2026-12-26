@@ -73,7 +73,7 @@ export default function Hero() {
 
         <h1 className="mt-8 text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
           Run every field job from{" "}
-          <span className="text-primary">request to receipt</span>.
+          <span className="text-primary">request to receipt.</span>
         </h1>
 
         <p className="mt-8 max-w-2xl text-base leading-7 text-foreground sm:text-lg">
