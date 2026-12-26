@@ -1,20 +1,15 @@
 "use client";
 
-import gsap from "gsap";
-import { ScrollToPlugin } from "gsap/ScrollToPlugin";
+import { useLenis } from "lenis/react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export default function HowItWorksButton() {
+  const lenis = useLenis();
+
   const smoothScroll = (event: React.MouseEvent<HTMLAnchorElement>) => {
     event.preventDefault();
-    gsap.registerPlugin(ScrollToPlugin);
-    gsap.to(window, {
-      duration: 0.9,
-      scrollTo: "#how-it-works",
-      ease: "power2.inOut",
-      overwrite: "auto",
-    });
+    lenis?.scrollTo("#how-it-works", { duration: 0.9 });
   };
 
   return (

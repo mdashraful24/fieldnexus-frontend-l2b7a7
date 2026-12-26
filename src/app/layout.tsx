@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
+import "lenis/dist/lenis.css";
 import "./globals.css";
 import { WelcomeModal } from "@/components/common/WelcomeModal";
 import { ThemeProvider } from "@/components/theme/theme-provider";
