@@ -14,7 +14,7 @@ export default function AccessDenied() {
           </h1>
           <p>
             Please go back to the{" "}
-            <Link href="/" className="hover:text-blue-500 underline">
+            <Link href="/" className="hover:text-blue-600 underline dark:hover:text-blue-300">
               home
             </Link>
             .

@@ -69,7 +69,7 @@ export default function Footer() {
                   <li key={link.url}>
                     <Link
                       href={link.url}
-                      className="text-sm text-muted-foreground transition-colors hover:text-blue-500 hover:underline"
+                      className="text-sm text-muted-foreground transition-colors hover:text-blue-600 hover:underline dark:hover:text-blue-300"
                     >
                       {link.label}
                     </Link>
@@ -91,7 +91,7 @@ export default function Footer() {
               href="https://ashraful-islam-ratul.netlify.app/"
               target="_blank"
               rel="noreferrer"
-              className="text-foreground transition-colors hover:text-blue-500 hover:underline"
+              className="text-foreground transition-colors hover:text-blue-600 hover:underline dark:hover:text-blue-300"
             >
               Ashraful Islam Ratul
             </a>
@@ -102,7 +102,7 @@ export default function Footer() {
               <li key={link.url}>
                 <Link
                   href={link.url}
-                  className="text-xs text-muted-foreground transition-colors hover:text-blue-500 hover:underline"
+                  className="text-xs text-muted-foreground transition-colors hover:text-blue-600 hover:underline dark:hover:text-blue-300"
                 >
                   {link.label}
                 </Link>

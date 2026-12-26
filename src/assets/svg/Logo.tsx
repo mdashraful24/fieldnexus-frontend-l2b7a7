@@ -13,11 +13,13 @@ export default function Logo() {
         <path
           d="M16.4992 2H37.5808L22.0816 24.9729H1L16.4992 2Z"
           fill="#007AFF"
+          className="dark:fill-sky-400"
         />
         <g id="shadow">
           <path
             d="M17.4231 27.1022L11.4199 36.0002H33.5015L49.0007 13.0273H32.7031L23.2071 27.1022H17.4231Z"
             fill="#312ECB"
+            className="dark:fill-blue-500"
           />
         </g>
       </g>

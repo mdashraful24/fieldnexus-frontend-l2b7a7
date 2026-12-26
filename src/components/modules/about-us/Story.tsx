@@ -78,7 +78,7 @@ export default function Story() {
                 className="group flex flex-col gap-5 p-8 transition-colors hover:bg-muted/40"
               >
                 <div className="flex items-center justify-between">
-                  <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-white transition-colors duration-300 ring-1 ring-primary/20 group-hover:scale-105">
+                  <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-primary-foreground transition-colors duration-300 ring-1 ring-primary/20 group-hover:scale-105">
                     <item.icon className="size-6" />
                   </div>
                   <span className="text-xs font-semibold tracking-widest text-muted-foreground">

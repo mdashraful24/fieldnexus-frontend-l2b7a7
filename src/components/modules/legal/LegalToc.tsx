@@ -82,7 +82,7 @@ export default function LegalToc({ items }: { items: TocItem[] }) {
                   className={cn(
                     "-ml-px block border-l-2 py-1.5 pl-4 text-sm transition-colors hover:text-foreground",
                     isActive
-                      ? "border-primary font-medium text-primary dark:text-blue-500"
+                      ? "border-primary font-medium text-primary dark:text-blue-400"
                       : "border-transparent text-muted-foreground",
                   )}
                 >

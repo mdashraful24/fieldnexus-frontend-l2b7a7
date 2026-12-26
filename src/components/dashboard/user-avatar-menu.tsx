@@ -52,7 +52,7 @@ function UserAvatar({
     <Avatar className={className}>
       {imageUrl ? <AvatarImage src={imageUrl} alt={name} /> : null}
       <AvatarFallback
-        className={`bg-primary/10 font-semibold text-blue-500 ${fallbackClassName ?? ""}`}
+        className={`bg-primary/10 font-semibold text-blue-600 dark:text-blue-400 ${fallbackClassName ?? ""}`}
       >
         {getInitials(name)}
       </AvatarFallback>

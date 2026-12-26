@@ -4,7 +4,7 @@ export function StepFeatures() {
   return (
     <div className="space-y-7">
       <div className="text-center space-y-3">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-500">
+        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-600 dark:text-blue-400">
           Everything you need
         </p>
         <h3 className="text-2xl font-bold">Powerful features, zero clutter</h3>

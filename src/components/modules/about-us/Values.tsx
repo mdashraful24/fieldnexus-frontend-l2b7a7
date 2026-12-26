@@ -43,7 +43,7 @@ export default function Values() {
               key={value.title}
               className="flex flex-col gap-4 rounded-3xl border bg-card p-8 group"
             >
-              <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-white transition-colors duration-300">
+              <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-primary-foreground transition-colors duration-300">
                 <value.icon className="size-6" />
               </div>
               <h3 className="mt-2 text-lg font-medium">{value.title}</h3>

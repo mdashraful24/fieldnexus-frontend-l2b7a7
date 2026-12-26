@@ -41,7 +41,7 @@ export default function VendorCard({
     <Card className="flex h-full flex-col px-4 py-8 rounded-3xl hover:shadow-lg dark:hover:shadow-primary transition-shadow duration-300">
       <CardContent className="flex flex-1 flex-col gap-5">
         <div className="flex items-start gap-4">
-          <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-primary/10 text-lg font-semibold text-blue-500">
+          <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-primary/10 text-lg font-semibold text-blue-600 dark:text-blue-400">
             {initials || "V"}
           </span>
           <div className="min-w-0 flex-1">
@@ -91,7 +91,7 @@ export default function VendorCard({
 
         <Button
           variant="outline"
-          className="w-full p-5 bg-primary/80 hover:bg-primary dark:bg-primary text-white hover:text-white transition-colors duration-300 mt-3"
+          className="w-full p-5 bg-primary/80 hover:bg-primary dark:bg-primary text-primary-foreground hover:text-primary-foreground transition-colors duration-300 mt-3"
           render={<Link href={`/vendors/details?vendorId=${vendorId}`} />}
           nativeButton={false}
         >

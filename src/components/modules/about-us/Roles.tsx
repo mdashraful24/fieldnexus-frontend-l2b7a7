@@ -56,7 +56,7 @@ export default function Roles() {
               className="flex flex-col gap-5 rounded-3xl border bg-card p-8 group"
             >
               <div className="flex items-center gap-3">
-                <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-white transition-colors duration-300">
+                <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary text-primary group-hover:text-primary-foreground transition-colors duration-300">
                   <group.icon className="size-6" />
                 </div>
                 <h3 className="text-lg font-medium">{group.title}</h3>

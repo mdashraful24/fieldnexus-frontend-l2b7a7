@@ -137,11 +137,11 @@ export default function Header() {
               key={route.url}
               href={route.url}
               aria-current={isActive(route.url) ? "page" : undefined}
-              className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors hover:bg-primary/10 hover:text-blue-600 ${
+              className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors hover:bg-primary/10 hover:text-blue-600 dark:hover:text-blue-300 ${
                 route.url === "/contact" ? "hidden lg:inline-flex" : ""
               } ${
                 isActive(route.url)
-                  ? "bg-primary/20 text-blue-600 font-semibold"
+                  ? "bg-primary/20 text-blue-600 font-semibold dark:text-blue-300"
                   : "text-muted-foreground"
               }`}
             >

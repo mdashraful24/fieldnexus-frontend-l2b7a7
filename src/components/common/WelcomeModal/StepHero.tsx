@@ -13,7 +13,7 @@ export function StepHero() {
       </div>
 
       <div className="space-y-5 max-w-lg">
-        <p className="text-md font-semibold uppercase tracking-[0.22em] text-blue-600">
+        <p className="text-md font-semibold uppercase tracking-[0.22em] text-blue-600 dark:text-blue-400">
           Field Service Management
         </p>
         <h2 className="text-3xl font-bold tracking-tight text-foreground leading-[1.15]">
