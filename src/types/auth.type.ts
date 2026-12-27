@@ -31,7 +31,7 @@ export interface ResetPasswordPayload {
 }
 
 export interface GoogleLoginPayload {
-  idToken: string;
+  accessToken: string;
 }
 
 export interface IAuthTokens {

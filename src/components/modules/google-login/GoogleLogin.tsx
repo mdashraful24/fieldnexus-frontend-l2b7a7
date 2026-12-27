@@ -1,10 +1,6 @@
 "use client";
 
-import {
-  type CredentialResponse,
-  type MomentListener,
-  useGoogleOneTapLogin,
-} from "@react-oauth/google";
+import { useGoogleLogin } from "@react-oauth/google";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/spinner";
@@ -21,16 +17,18 @@ export default function GoogleLoginComponent() {
 }
 
 function GoogleLoginButton() {
-  const [promptRequested, setPromptRequested] = useState(false);
+  const [popupPending, setPopupPending] = useState(false);
   const { mutate: googleLogin, isPending } = useGoogleOAuth();
   const { redirectToDashboard, isRedirecting } = useRedirectToDashboard();
   const isBusy = isPending || isRedirecting;
 
-  const handleGoogleLoginSuccess = (credentialResponse: CredentialResponse) => {
-    setPromptRequested(false);
-    const idToken = credentialResponse.credential;
+  const handleGoogleLoginSuccess = (tokenResponse: {
+    access_token?: string;
+  }) => {
+    const accessToken = tokenResponse.access_token;
 
-    if (!idToken) {
+    if (!accessToken) {
+      setPopupPending(false);
       toast.add({
         title: "Google Login Failed",
         description:
@@ -41,9 +39,7 @@ function GoogleLoginButton() {
     }
 
     googleLogin(
-      {
-        idToken,
-      },
+      { accessToken },
       {
         onSuccess: async () => {
           toast.add({
@@ -60,51 +56,47 @@ function GoogleLoginButton() {
             type: "error",
           });
         },
+        onSettled: () => setPopupPending(false),
       },
     );
   };
 
-  const handleGoogleLoginError = () => {
-    setPromptRequested(false);
-    toast.add({
-      title: "Google Login Failed",
-      description: "Something went wrong. Please try again.",
-      type: "error",
-    });
-  };
-
-  const handlePromptMoment: MomentListener = (notification) => {
-    if (notification.isNotDisplayed()) {
-      setPromptRequested(false);
+  const login = useGoogleLogin({
+    scope: "openid email profile",
+    onSuccess: handleGoogleLoginSuccess,
+    onError: () => {
+      setPopupPending(false);
       toast.add({
-        title: "Google Login Unavailable",
-        description: "Google sign-in is unavailable. Please try again later.",
+        title: "Google Login Failed",
+        description: "Something went wrong. Please try again.",
         type: "error",
       });
-      return;
-    }
-
-    if (notification.isSkippedMoment() || notification.isDismissedMoment()) {
-      setPromptRequested(false);
-    }
-  };
-
-  useGoogleOneTapLogin({
-    onSuccess: handleGoogleLoginSuccess,
-    onError: handleGoogleLoginError,
-    promptMomentNotification: handlePromptMoment,
-    disabled: !promptRequested || isBusy,
+    },
+    onNonOAuthError: (error) => {
+      setPopupPending(false);
+      if (error.type !== "popup_closed") {
+        toast.add({
+          title: "Google Login Failed",
+          description:
+            "Unable to open Google sign-in. Check your browser's pop-up settings and try again.",
+          type: "error",
+        });
+      }
+    },
   });
 
   return (
     <Button
       type="button"
       variant="outline"
-      disabled={promptRequested || isBusy}
-      onClick={() => setPromptRequested(true)}
+      disabled={popupPending || isBusy}
+      onClick={() => {
+        setPopupPending(true);
+        login();
+      }}
       className="h-10 w-full gap-2 text-sm font-semibold"
     >
-      {promptRequested || isBusy ? (
+      {popupPending || isBusy ? (
         <Spinner />
       ) : (
         <svg
